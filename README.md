@@ -19,7 +19,7 @@ HRFN is an independent fan project exploring how different Fortnite chapters and
 | Version | Status |
 | --- | --- |
 | Chapter 3: Season 1 | Initial development target |
-| Chapter 1: Season 1 | Planned |
+| Chapter 1: Season 3 | Planned |
 | Chapter 5: Season 2 | Planned |
 | And more! | Future targets |
 
