@@ -21,9 +21,9 @@ HRFN is an independent fan project exploring how different Fortnite chapters and
 | Chapter 3: Season 1 | Initial development target |
 | Chapter 1: Season 1 | Planned |
 | Chapter 5: Season 2 | Planned |
-| More Chapter X: Season X versions | Future targets |
+| And more! | Future targets |
 
-The list is not limited to these examples. More chapters and seasons can be added as separate HRFN versions over time.
+These are only examples. HRFN can expand to **Chapter X: Season X** versions—and more!
 
 ## Development roadmap
 
