@@ -4,21 +4,21 @@
 
 HRFN is an independent fan project exploring how different Fortnite chapters and seasons could be recreated in one organized project. HRFN is an umbrella project for multiple version targets—not just one season.
 
-> **Current focus: Chapter 3: Season 1**
+> **Current focus: Chapter 6: Season 2**
 
 ## Project vision
 
 - Build an original, playable battle-royale experience inspired by different Fortnite eras.
 - Organize each release by its chapter and season.
 - Support many targets using the naming format **Chapter X: Season X**.
-- Begin with Chapter 3: Season 1, then expand to other chapter/season targets.
+- Begin with Chapter 6: Season 2, then expand to other chapter/season targets.
 - Keep the development workflow iPhone-first wherever practical.
 
 ## Chapter and season targets
 
 | Version | Status |
 | --- | --- |
-| Chapter 3: Season 1 | Initial development target |
+| Chapter 6: Season 2 | Initial development target |
 | Chapter 1: Season 3 | Planned |
 | Chapter 5: Season 2 | Planned |
 | And more! | Future targets |
